@@ -3,12 +3,10 @@ layout: homepage
 ---
 
 ## About Me
-<p align="left">
-  <img src="./assets/img/tongji.png" width="25%">
-</p>
-<p align="left">
-  <img src="./assets/img/aau.png" width="25%">
-</p>
+<div style="display:flex; gap:24px; align-items:flex-start;">
+  <img src="./assets/img/tongji.png" width="30%">
+  <img src="./assets/img/aau.png" width="30%">
+</div>
 I am a Ph.D. student in Computer Science and Technology at **Tongji University**, expecting to graduate in **March 2027**. I received my Bachelor’s degree from **Anhui Agricultural University**. My research has been published in top-tier AI and data mining venues, including **ICML**, **ICLR**, **AAAI**, **ICDE**, **IEEE TITS**, and **ESWA**.
 
 ## Research Interests
