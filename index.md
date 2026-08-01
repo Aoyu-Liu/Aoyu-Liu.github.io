@@ -23,4 +23,4 @@ I am dedicated to advancing **Data Mining**, **AI for Science** and **Large Lang
 
 {% include_relative _includes/publications.md %}
 
-
+{% include_relative _includes/services.md %}
