@@ -5,9 +5,11 @@ main:
   conference_short: AAAI
   conference: "The 41st Annual AAAI Conference on Artificial Intelligence <strong>(AAAI-27)</strong>, 2027 (Accepted)."
   image: https://raw.githubusercontent.com/Aoyu-Liu/Aoyu-Liu.github.io/5ea99166eaaf63321e93e277817ab8cef9fd26c5/_includes/pad.png
-  image_alt: "Graph diagrams and a chart illustrating noise amplification and model scaling challenges in message passing."
-  image_fit: contain
-
+  pdf: https://openreview.net/pdf?id=qiy68EEwhh # 待更新为预印本链接
+  code: https://github.com/Aoyu-Liu/STPDE
+  bibtex: https://aoyu-liu.github.io/ # 待更新为BibTeX文件路径
+  notes: "CCF-A"
+  
 - title: 'Decoupling Universal Laws and Environmental Heterogeneity: A Physics-Inspired Framework for Robust Spatio-Temporal Forecasting'
   authors: "<strong>Aoyu Liu</strong>, Liming Wei, Yaying Zhang* (*Corresponding authors)"
   conference_short: ICML
