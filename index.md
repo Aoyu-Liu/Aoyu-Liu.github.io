@@ -14,6 +14,7 @@ I am dedicated to advancing **Data Mining**, **AI for Science** and **Large Lang
 - **Robust Machine Learning:** Continual learning, out-of-distribution generalization, and cross-domain transfer learning.
   
 ## News
+- **[Dec. 2026]** Our paper “Pattern Anchoring and Decoupling for Large-Scale Urban Spatio-Temporal Forecasting” has been accepted to AAAI 2027.
 - **[May. 2026]** Our paper about Robust ST forecasting is accepted to ICML 2026.
 - **[Jan. 2026]** Our paper about ST continual forecasting is accepted to ICLR 2026.
 - **[Nov. 2025]** Our paper about ST learning is accepted to AAAI 2026.
